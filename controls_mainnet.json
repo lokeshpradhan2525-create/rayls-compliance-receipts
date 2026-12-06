@@ -1,0 +1,2133 @@
+{
+ "chain_id": 72957,
+ "block": 15920446,
+ "rpc": "https://mainnet-rpc.rayls.com",
+ "rpc_calls": 428,
+ "utc": "2026-12-06T16:48:52Z",
+ "tokens": [
+  {
+   "address": "0x0000000000000000000000000000000000000400",
+   "symbol": "USDr",
+   "name": "USD Rayls",
+   "holders": 1268,
+   "code_bytes": 1,
+   "code_hash": "bc36789e7a1e2814",
+   "resolved": "direct",
+   "families": [],
+   "selectors": {},
+   "live": {
+    "answers": []
+   }
+  },
+  {
+   "address": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+   "symbol": "RLS",
+   "name": "Rayls",
+   "holders": 925,
+   "code_bytes": 9977,
+   "code_hash": "ed6ff7a3ff1685c4",
+   "resolved": "EIP-1967 proxy -> 0x07e17e17e17e17e17e17e17e17e17e17e17e17eb",
+   "families": [
+    "pause",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001",
+   "symbol": "USDC.e",
+   "name": "Bridged USDC (Stargate)",
+   "holders": 17,
+   "code_bytes": 23464,
+   "code_hash": "9bc7d8359064ffff",
+   "resolved": "OpenZeppelin legacy proxy -> 0xb1eead6959cb5bb9b20417d6689922523b2b86c3",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)",
+     "unBlacklist(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeTo(address)",
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120",
+    "answers": [
+     "blocklist"
+    ]
+   }
+  },
+  {
+   "address": "0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+   "symbol": "BRL1.p",
+   "name": "Bridged BRL1 (Polygon)",
+   "holders": 9,
+   "code_bytes": 7219,
+   "code_hash": "cfb6a44a63cc71f7",
+   "resolved": "EIP-1967 proxy -> 0xcacba996ca4c2ac37144ba30bfebc5f7cdbd36d7",
+   "families": [
+    "pause",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burn(address,uint256)",
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x4a10003baAafbfbFb460bb6d4d597f107781e900",
+   "symbol": "mREAL",
+   "name": "Mock Real Stable Coin",
+   "holders": 9,
+   "code_bytes": 2110,
+   "code_hash": "801386fffa5c091e",
+   "resolved": "direct",
+   "families": [
+    "mint_burn"
+   ],
+   "selectors": {
+    "mint_burn": [
+     "burn(address,uint256)",
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": []
+   }
+  },
+  {
+   "address": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+   "symbol": "RLSTKONE02",
+   "name": "Rayls Token One 02",
+   "holders": 9,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x73b17a8d2b77269e95cc3079b4d88bdb17cec282",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7",
+   "symbol": "AMC01",
+   "name": "AMC TIDC",
+   "holders": 8,
+   "code_bytes": 11565,
+   "code_hash": "3402cb9398881473",
+   "resolved": "direct",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "canTransfer(address,address,uint256)"
+    ],
+    "forced_transfer": [
+     "forcedTransfer(address,address,uint256)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+   "symbol": "TKONE01",
+   "name": "TokenOne TIDC",
+   "holders": 6,
+   "code_bytes": 11565,
+   "code_hash": "3402cb9398881473",
+   "resolved": "direct",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "canTransfer(address,address,uint256)"
+    ],
+    "forced_transfer": [
+     "forcedTransfer(address,address,uint256)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x36DbD8dd8521E19d0Cfd70763909D7e521d2e386",
+   "symbol": "PUBLDRM01",
+   "name": "VIRTU",
+   "holders": 6,
+   "code_bytes": 13355,
+   "code_hash": "259731a6909576fc",
+   "resolved": "EIP-1967 proxy -> 0xbe4f9a4c8a8d25720ed63982ee31b5d1853b9512",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xf69A6c9E5B1BC873c2533221Fa2845e145928EC6",
+   "symbol": "BORAANTECIPAR",
+   "name": "BORA ANTECIPAR TOKEN",
+   "holders": 4,
+   "code_bytes": 9325,
+   "code_hash": "644482c7186400bf",
+   "resolved": "EIP-1967 proxy -> 0xc23957e7fea98ebd017abe15a4e7770797ff6d8d",
+   "families": [
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x70Cf5AC7c156eFf64f753F859d3C2732Df6B4352",
+   "symbol": "BRLN",
+   "name": "BRLN",
+   "holders": 4,
+   "code_bytes": 13387,
+   "code_hash": "8a4b01e61a268e86",
+   "resolved": "EIP-1967 proxy -> 0x00384405284f9fdc7f63d61c28a3ddcb48d61941",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "unBlacklist(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0xc9d17264f44249908a3ab9accf03c814c924196e",
+    "answers": []
+   }
+  },
+  {
+   "address": "0xD36A1B9D945177AC881975e1136FF864490206f1",
+   "symbol": "BRLN",
+   "name": "BRLN",
+   "holders": 4,
+   "code_bytes": 13387,
+   "code_hash": "8a4b01e61a268e86",
+   "resolved": "EIP-1967 proxy -> 0x47fd463e79bbcb395425f1d16631d62810fda2ef",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "unBlacklist(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x92f35165bc5f550879de485884b1377059fdac34",
+    "answers": []
+   }
+  },
+  {
+   "address": "0xe14c117Ea3Eba1728cc8003590c04eb641F1e268",
+   "symbol": "BRLT",
+   "name": "BRLT Token",
+   "holders": 4,
+   "code_bytes": 12355,
+   "code_hash": "210a428993023f5e",
+   "resolved": "EIP-1967 proxy -> 0xccabfeb0bf2879587356dbe41a473b1c35871b6c",
+   "families": [
+    "pause",
+    "freeze",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "freeze": [
+     "freeze(address)",
+     "isFrozen(address)",
+     "unfreeze(address)"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "addToWhitelist(address)",
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burn(address,uint256)",
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "freeze",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xCc180Cb4031dE7C2Ec3d4c16e36EdE4c6550eda0",
+   "symbol": "amfiOne",
+   "name": "AmFi CDI + 5%",
+   "holders": 3,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x7501be174728880a31b3044610973b6d4f446d99",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+   "symbol": "TKONE02",
+   "name": "TokenOne TIDC02",
+   "holders": 3,
+   "code_bytes": 11565,
+   "code_hash": "b299d91e75eaca4f",
+   "resolved": "direct",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "canTransfer(address,address,uint256)"
+    ],
+    "forced_transfer": [
+     "forcedTransfer(address,address,uint256)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x7B4553a35D3020064cB464a8D75a4735FfdA15Bd",
+   "symbol": "USDA",
+   "name": "USDA",
+   "holders": 3,
+   "code_bytes": 7823,
+   "code_hash": "1581b18d2e90e256",
+   "resolved": "direct",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "owner": "0xdead1f5af792afc125812e875a891b038f888258",
+    "answers": []
+   }
+  },
+  {
+   "address": "0xd8cF92E9B6Fae6B32f795AcB11Edd50E8dD6Ff4d",
+   "symbol": "WETH",
+   "name": "WETH",
+   "holders": 3,
+   "code_bytes": 4126,
+   "code_hash": "a7ab0aacaaa6cb99",
+   "resolved": "direct",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "owner": "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120",
+    "answers": []
+   }
+  },
+  {
+   "address": "0x1e3260089E9335c161D0f58b311e1E0A164d49B8",
+   "symbol": "ANTECIPE01 4",
+   "name": "ANTECIEPE-01 4",
+   "holders": 2,
+   "code_bytes": 91571,
+   "code_hash": "4ba4215e35b3ba0f",
+   "resolved": "EIP-2535 diamond, 11 facets",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "owner": "0xf911634d51b42440b1b54ae784697fa09f6cc15f",
+    "answers": []
+   }
+  },
+  {
+   "address": "0xca7A252233CAee3778052d0f89c00AD36c9b30Ee",
+   "symbol": "ANTECIPE01 2",
+   "name": "ANTECIEPE-1 2",
+   "holders": 2,
+   "code_bytes": 91571,
+   "code_hash": "4ba4215e35b3ba0f",
+   "resolved": "EIP-2535 diamond, 11 facets",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "owner": "0xf911634d51b42440b1b54ae784697fa09f6cc15f",
+    "answers": []
+   }
+  },
+  {
+   "address": "0x0Dc6dDc519234b83C3BC01BcB00D2dD7677F4053",
+   "symbol": "CDBTST01",
+   "name": "Ativo de Teste da Plataforma Droom \u2014 Rayls",
+   "holders": 2,
+   "code_bytes": 13355,
+   "code_hash": "f5e177cee0753839",
+   "resolved": "EIP-1967 proxy -> 0x14d336e75cd03cea72cd362670d266da3c1cb408",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x80582CBa1E76A7839C69Fcb127Ca52e38038eE9f",
+   "symbol": "DROOM",
+   "name": "Droom Stable Rayls",
+   "holders": 2,
+   "code_bytes": 9325,
+   "code_hash": "644482c7186400bf",
+   "resolved": "EIP-1967 proxy -> 0xc23957e7fea98ebd017abe15a4e7770797ff6d8d",
+   "families": [
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x7Ee9208dB3B34Cb0d4E21E510f02a72c2794b5a5",
+   "symbol": "nmRcv",
+   "name": "NimoReceivablesVault",
+   "holders": 2,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x4d76d208692c1b1c22d77350b89396d76c947e22",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0x1343994e136B6b15CBB2eB4075e0E73b8c4Ebce0",
+   "symbol": "USD\u20ae0",
+   "name": "Stargate USD\u20ae0 (Bridged)",
+   "holders": 2,
+   "code_bytes": 17861,
+   "code_hash": "61466328a9d17e78",
+   "resolved": "EIP-1967 proxy -> 0x102d758f688a4c1c5a80b116bd945d4455460282",
+   "families": [
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "blocklist": [
+     "isBlocked(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "owner": "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120",
+    "answers": [
+     "blocklist"
+    ]
+   }
+  },
+  {
+   "address": "0x6a466cc6841363873dDD048cB2dbE7b8D9bB7956",
+   "symbol": "TKNONETest1",
+   "name": "Token One Test 1",
+   "holders": 2,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0xa54f6ac333dc33ee1f315b758ff0508c756f66e0",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0x688A4223b2eb26702827Fdf39a59aD373FE1e3b0",
+   "symbol": "AJ",
+   "name": "AJ TEST",
+   "holders": 1,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x71af09966cbed4434cca97c40fa38b8083548b95",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0x9f632BE4E41739c562795ECe76ac4fB72c75F6cA",
+   "symbol": "amfiTest",
+   "name": "AmFi test",
+   "holders": 1,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x7501be174728880a31b3044610973b6d4f446d99",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0xAb134c4662DD67D3b1BF90A9c0A6B91bB01DA31d",
+   "symbol": "ANTECIPE001 1",
+   "name": "ANTECIEPE 001 1",
+   "holders": 1,
+   "code_bytes": 91571,
+   "code_hash": "4ba4215e35b3ba0f",
+   "resolved": "EIP-2535 diamond, 11 facets",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "owner": "0xf911634d51b42440b1b54ae784697fa09f6cc15f",
+    "answers": []
+   }
+  },
+  {
+   "address": "0x7B17B25EBD9a2588331754C6732fc4334060583E",
+   "symbol": "RCV",
+   "name": "ANTECIEPE 001-Receivable",
+   "holders": 1,
+   "code_bytes": 8613,
+   "code_hash": "631ea1a12e3c4f7c",
+   "resolved": "clone of 0x5b947f58b2ef01af0b6f79191b78f5bbe8a250ec",
+   "families": [
+    "roles",
+    "mint_burn"
+   ],
+   "selectors": {
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xe71177d0d17699aF42ee8Ef54701937f26F125c9",
+   "symbol": "RCV",
+   "name": "ANTECIEPE-01-Receivable",
+   "holders": 1,
+   "code_bytes": 8613,
+   "code_hash": "631ea1a12e3c4f7c",
+   "resolved": "clone of 0x5b947f58b2ef01af0b6f79191b78f5bbe8a250ec",
+   "families": [
+    "roles",
+    "mint_burn"
+   ],
+   "selectors": {
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x6702Cf93c0571172d2cC17dF5aFC3D7Db2619f97",
+   "symbol": "ANTECIPE1",
+   "name": "ANTECIPE 1",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "87d86b1d846f8ce8",
+   "resolved": "EIP-1967 proxy -> 0xb8947111456d95a070b12602956c24fad8d655f8",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x113D4eD8424725310Ee259f68ba99C05396d117C",
+   "symbol": "ANTECIPE 3",
+   "name": "ANTECIPE - CART\u00d5ES 3",
+   "holders": 1,
+   "code_bytes": 91571,
+   "code_hash": "4ba4215e35b3ba0f",
+   "resolved": "EIP-2535 diamond, 11 facets",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "owner": "0xf911634d51b42440b1b54ae784697fa09f6cc15f",
+    "answers": []
+   }
+  },
+  {
+   "address": "0xA801A25d6813ED42225E26d69c088F85648a2e28",
+   "symbol": "CDBTST01",
+   "name": "Ativo de Teste da Plataforma Droom",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "4fb8678510115b89",
+   "resolved": "EIP-1967 proxy -> 0xc9dd131f4f25ee6397687b6b21409e6fc54d4f96",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xe179A4577d4d4411F4eD58D1C9fF063083080eb4",
+   "symbol": "BRL1",
+   "name": "BRL1 Mock",
+   "holders": 1,
+   "code_bytes": 2031,
+   "code_hash": "dce7ce62f14d8be6",
+   "resolved": "direct",
+   "families": [
+    "mint_burn"
+   ],
+   "selectors": {
+    "mint_burn": [
+     "burn(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": []
+   }
+  },
+  {
+   "address": "0x5F9f67A65feB9190333a5148Ed54FAd55b406282",
+   "symbol": "BRLN",
+   "name": "BRLN",
+   "holders": 1,
+   "code_bytes": 13387,
+   "code_hash": "8a4b01e61a268e86",
+   "resolved": "EIP-1967 proxy -> 0xeb8f9487376ae048ae1e8295be22ce43493b4396",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "unBlacklist(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0xfb550a0618f900527975393863fef1790a48c642",
+    "answers": []
+   }
+  },
+  {
+   "address": "0x94B4fa04CD52f1C4d77930FB739F66c8EA820067",
+   "symbol": "CDBTST01",
+   "name": "CDB Capitare Test",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "a2b8bc791a99943c",
+   "resolved": "EIP-1967 proxy -> 0x97c8bf4ae86e5f74a3de2f8169f697f74e23645e",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xCD095edDaABA4D9Be801E4eF77fDBA47919782f3",
+   "symbol": "CDBTST01",
+   "name": "CDB Teste Automatizado",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "b61aa137e744ecd2",
+   "resolved": "EIP-1967 proxy -> 0x361a9163b263f5d1d494b1062d0c88f65e619089",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xbA98f9fcc47049eb70850BDD4A92146b2DE77513",
+   "symbol": "CDBTST01",
+   "name": "CDB Teste Automatizado 02",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "6e2c26ae17c276cc",
+   "resolved": "EIP-1967 proxy -> 0x3f5a0f53b335468baee71cfe5ad2b81bcd828031",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xe5329F8ccFEfdaAcB8D007C77Dd07173aC0dB8D3",
+   "symbol": "1-DEB-PILAR-S01",
+   "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 1\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "1c529d648db25976",
+   "resolved": "EIP-1967 proxy -> 0x29618bdb43bf1bb9ac9eebcd4628c2cc0552f7b8",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x7F955117298C506601218C35A87750596E8c28EE",
+   "symbol": "1-DEB-PILAR-S02",
+   "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 2\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "34e902bc324e0284",
+   "resolved": "EIP-1967 proxy -> 0xad9e0116452d99ab1106720fe6df8f518fcb8826",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x863f28d752e5aB8EbCC58477f7c2BaA59508e810",
+   "symbol": "1-DEB-PILAR-S03",
+   "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 3\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "5ff88998248e0239",
+   "resolved": "EIP-1967 proxy -> 0x4bbfac91c97ac51f34e0df9f14d042177d578580",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x96c4fD126c6f21349a7cB393A14F7D6e62317cfe",
+   "symbol": "1-DEB-PILAR-S04",
+   "name": "Debentures Simples \u2014 1\u00aa Emissao \u2014 4\u00aa Serie \u2014 Securitizadora Pilar S.A.",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "869d06ddd083dcdd",
+   "resolved": "EIP-1967 proxy -> 0x59313234fc90dcbe418e3a5513579d9f18609741",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x1365105Ed513cA7980F5D2Da01DD2b4447A19ceC",
+   "symbol": "ECAT",
+   "name": "EnygmaCat",
+   "holders": 1,
+   "code_bytes": 2035,
+   "code_hash": "c2aac5ec05139fc2",
+   "resolved": "direct",
+   "families": [
+    "mint_burn"
+   ],
+   "selectors": {
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": []
+   }
+  },
+  {
+   "address": "0xc36176673C3D827C9a41669861E36831d4cC9DBf",
+   "symbol": "ECAT",
+   "name": "EnygmaCat",
+   "holders": 1,
+   "code_bytes": 2035,
+   "code_hash": "c2aac5ec05139fc2",
+   "resolved": "direct",
+   "families": [
+    "mint_burn"
+   ],
+   "selectors": {
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": []
+   }
+  },
+  {
+   "address": "0x84035676fa725c25346F91E17e4a9f1B41AB1F4F",
+   "symbol": "GIRU01",
+   "name": "Giru 01",
+   "holders": 1,
+   "code_bytes": 11565,
+   "code_hash": "3402cb9398881473",
+   "resolved": "direct",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "canTransfer(address,address,uint256)"
+    ],
+    "forced_transfer": [
+     "forcedTransfer(address,address,uint256)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+   "symbol": "NF01",
+   "name": "NF01",
+   "holders": 1,
+   "code_bytes": 7395,
+   "code_hash": "a2d86ec0b1f4353f",
+   "resolved": "direct",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles",
+    "mint_burn"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "canTransfer(address,address,uint256)"
+    ],
+    "forced_transfer": [
+     "forcedTransfer(address,address,uint256)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+   "symbol": "NF02",
+   "name": "NF02",
+   "holders": 1,
+   "code_bytes": 7395,
+   "code_hash": "ef475bcd5f19aa53",
+   "resolved": "direct",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles",
+    "mint_burn"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "canTransfer(address,address,uint256)"
+    ],
+    "forced_transfer": [
+     "forcedTransfer(address,address,uint256)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+   "symbol": "NF03",
+   "name": "NF03",
+   "holders": 1,
+   "code_bytes": 7395,
+   "code_hash": "52214c6d1df16d04",
+   "resolved": "direct",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles",
+    "mint_burn"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "canTransfer(address,address,uint256)"
+    ],
+    "forced_transfer": [
+     "forcedTransfer(address,address,uint256)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x067f3c07a9f60C7Fc330E68B85c14A355fD965de",
+   "symbol": "nmRcv",
+   "name": "NimoReceivablesVault",
+   "holders": 1,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x4d76d208692c1b1c22d77350b89396d76c947e22",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0x6201d1D86321fE3E7023bBDa517492C0dbE87126",
+   "symbol": "oTEST-RAYLS-1",
+   "name": "Onyx Test Vault Rayls 1",
+   "holders": 1,
+   "code_bytes": 7907,
+   "code_hash": "0d048578b8877443",
+   "resolved": "beacon proxy -> 0x1b3694907ed7459c7b0116e7c6a4b7788288577f",
+   "families": [
+    "owner"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "owner": "0xb6a587c9b86b0c8c5c9f7250660abfdf7019fe47",
+    "answers": []
+   }
+  },
+  {
+   "address": "0xc6494f342f7129ED85FBdAf0E5b45EFeBd5953e8",
+   "symbol": "REIS",
+   "name": "REIS",
+   "holders": 1,
+   "code_bytes": 4247,
+   "code_hash": "34e995b8a2963541",
+   "resolved": "direct",
+   "families": [
+    "owner"
+   ],
+   "selectors": {
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "owner": "0x05feef8bc222a91b22d135c6ad09e12d7e3d2cd6",
+    "answers": []
+   }
+  },
+  {
+   "address": "0x04EEF8E4c8bf6778eF99F517be78f41928337443",
+   "symbol": "TEST",
+   "name": "Test Stablecoin",
+   "holders": 1,
+   "code_bytes": 6629,
+   "code_hash": "3e2e7fabb493c171",
+   "resolved": "direct",
+   "families": [
+    "freeze",
+    "roles",
+    "mint_burn"
+   ],
+   "selectors": {
+    "freeze": [
+     "freeze(address)",
+     "isFrozen(address)",
+     "unfreeze(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": [
+     "freeze",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x8e6effC1A950C2780BAC406243bbC1b58469C0Be",
+   "symbol": "TEST",
+   "name": "Test Stablecoin",
+   "holders": 1,
+   "code_bytes": 6629,
+   "code_hash": "3e2e7fabb493c171",
+   "resolved": "direct",
+   "families": [
+    "freeze",
+    "roles",
+    "mint_burn"
+   ],
+   "selectors": {
+    "freeze": [
+     "freeze(address)",
+     "isFrozen(address)",
+     "unfreeze(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ]
+   },
+   "live": {
+    "answers": [
+     "freeze",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xef793A04bcCff264457d01483Aed16aCBb526D65",
+   "symbol": "RALYS01",
+   "name": "Token Bora Antecipar",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "38056777ed32ab79",
+   "resolved": "EIP-1967 proxy -> 0x47ba69de64e465e29a5c43204f2a26d13653ad0f",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x5a4744a727334be34Cb1502859c352e0cEDF2582",
+   "symbol": "PUBLDRM01",
+   "name": "VIRTU",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "f0c3ad178da2d4a3",
+   "resolved": "EIP-1967 proxy -> 0xcfe5a9566a09b9abfa1b31a5b1a14410e3dc941e",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0x7F769bcc3C59D1F5e0CB87a3AaA77fb5b6F43DE3",
+   "symbol": "PUBLDRM01",
+   "name": "VIRTU",
+   "holders": 1,
+   "code_bytes": 13355,
+   "code_hash": "6e98df63b529d97d",
+   "resolved": "EIP-1967 proxy -> 0xc015f8008ebc7861970d6dce3f0a32d22d6a103c",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)"
+    ],
+    "allowlist": [
+     "isWhitelisted(address)"
+    ],
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "answers": [
+     "allowlist",
+     "blocklist",
+     "roles"
+    ]
+   }
+  },
+  {
+   "address": "0xF8174d735F74b7E51bE1DF6Ea2a5d3838F093Dc7",
+   "symbol": "nmRcv2",
+   "name": "NimoReceivablesVault2",
+   "holders": 0,
+   "code_bytes": 23949,
+   "code_hash": "1acf00a5e373de32",
+   "resolved": "EIP-1967 proxy -> 0xd04deaba7fd06634764cbffe140011c69063ac77",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "allowlist": [
+     "isAllowed(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0x7513d6a402e582d180cfcd6d30c6d4e657451431",
+    "answers": [
+     "allowlist"
+    ]
+   }
+  },
+  {
+   "address": "0xF1bd8Ee9660Badd433FF38EDfe33e2353feaB843",
+   "symbol": "SOMOSVALOR",
+   "name": "SOMOSVALOR TOKEN",
+   "holders": 0,
+   "code_bytes": 9325,
+   "code_hash": "644482c7186400bf",
+   "resolved": "EIP-1967 proxy -> 0xc23957e7fea98ebd017abe15a4e7770797ff6d8d",
+   "families": [
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "roles": [
+     "getRoleAdmin(bytes32)",
+     "grantRole(bytes32,address)",
+     "hasRole(bytes32,address)"
+    ],
+    "mint_burn": [
+     "burnFrom(address,uint256)",
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "answers": [
+     "roles"
+    ]
+   }
+  }
+ ]
+}

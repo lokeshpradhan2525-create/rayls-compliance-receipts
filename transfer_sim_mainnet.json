@@ -1,0 +1,1406 @@
+{
+ "block": 15920446,
+ "unknown_sender": "0x1111111111111111111111111111111111111111",
+ "receiver": "0x2222222222222222222222222222222222222222",
+ "tokens": [
+  {
+   "address": "0x0000000000000000000000000000000000000400",
+   "symbol": "USDr",
+   "excluded": "no contract bytecode"
+  },
+  {
+   "address": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+   "symbol": "RLS",
+   "families": [
+    "pause",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x1463889D3a5EAAEE3f066d1CF438A8957F7Db98E",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001",
+   "symbol": "USDC.e",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+   "symbol": "BRL1.p",
+   "families": [
+    "pause",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xC7E33057e72A5331E9EcbdD8159995dE6c78f554",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x4a10003baAafbfbFb460bb6d4d597f107781e900",
+   "symbol": "mREAL",
+   "families": [
+    "mint_burn"
+   ],
+   "holder": "0x4d76D208692c1B1c22D77350b89396D76C947e22",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+   "symbol": "RLSTKONE02",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": "0x9F939b630510D1d92Ad7BDb40cE2348c31860603",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {
+    "isAllowed(holder)": true,
+    "isAllowed(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7",
+   "symbol": "AMC01",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "holder": "0xA76efE7EE3846D00F73a0F6ee3134bbc323e5F19",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "canTransfer(holder->unknown, 1)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+   "symbol": "TKONE01",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "holder": "0x8F5211B6007686E47311835aE51C8bb05F5Bb2D9",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "canTransfer(holder->unknown, 1)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x36DbD8dd8521E19d0Cfd70763909D7e521d2e386",
+   "symbol": "PUBLDRM01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x36DbD8dd8521E19d0Cfd70763909D7e521d2e386",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xf69A6c9E5B1BC873c2533221Fa2845e145928EC6",
+   "symbol": "BORAANTECIPAR",
+   "families": [
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xAb134c4662DD67D3b1BF90A9c0A6B91bB01DA31d",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x70Cf5AC7c156eFf64f753F859d3C2732Df6B4352",
+   "symbol": "BRLN",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0xAAa91F3A376cCC455Be040f6dfcd1409B335855D",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": false,
+    "reason": "BRLN: insufficient balance"
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xD36A1B9D945177AC881975e1136FF864490206f1",
+   "symbol": "BRLN",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0xbC33e0965b8E33865975C7667023E34512c97Ec4",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": false,
+    "reason": "BRLN: insufficient balance"
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xe14c117Ea3Eba1728cc8003590c04eb641F1e268",
+   "symbol": "BRLT",
+   "families": [
+    "pause",
+    "freeze",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xCc180Cb4031dE7C2Ec3d4c16e36EdE4c6550eda0",
+   "symbol": "amfiOne",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": "0x208a20A385dD925f3856a77C28d779372750E69d",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isAllowed(holder)": false,
+    "isAllowed(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+   "symbol": "TKONE02",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "holder": "0x94bD10D7f58d02a4f01b9D45C52f1335df7A7892",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "canTransfer(holder->unknown, 1)": false
+   },
+   "zero_from_unknown": {
+    "ok": false,
+    "reason": "CannotTransfer(address,address,uint256,uint256)"
+   },
+   "one_from_holder": {
+    "ok": false,
+    "reason": "CannotTransfer(address,address,uint256,uint256)"
+   }
+  },
+  {
+   "address": "0x7B4553a35D3020064cB464a8D75a4735FfdA15Bd",
+   "symbol": "USDA",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0xDeaD1F5aF792afc125812E875A891b038f888258",
+   "holder_is_contract": false,
+   "holder_is_owner": true,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xd8cF92E9B6Fae6B32f795AcB11Edd50E8dD6Ff4d",
+   "symbol": "WETH",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x1e3260089E9335c161D0f58b311e1E0A164d49B8",
+   "symbol": "ANTECIPE01 4",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0x1e3260089E9335c161D0f58b311e1E0A164d49B8",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xca7A252233CAee3778052d0f89c00AD36c9b30Ee",
+   "symbol": "ANTECIPE01 2",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0xca7A252233CAee3778052d0f89c00AD36c9b30Ee",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x0Dc6dDc519234b83C3BC01BcB00D2dD7677F4053",
+   "symbol": "CDBTST01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x0Dc6dDc519234b83C3BC01BcB00D2dD7677F4053",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x80582CBa1E76A7839C69Fcb127Ca52e38038eE9f",
+   "symbol": "DROOM",
+   "families": [
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x36DbD8dd8521E19d0Cfd70763909D7e521d2e386",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x7Ee9208dB3B34Cb0d4E21E510f02a72c2794b5a5",
+   "symbol": "nmRcv",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": "0x4d76D208692c1B1c22D77350b89396D76C947e22",
+   "holder_is_contract": false,
+   "holder_is_owner": true,
+   "rules": {
+    "isAllowed(holder)": true,
+    "isAllowed(unknown)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x1343994e136B6b15CBB2eB4075e0E73b8c4Ebce0",
+   "symbol": "USD\u20ae0",
+   "families": [
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x6a466cc6841363873dDD048cB2dbE7b8D9bB7956",
+   "symbol": "TKNONETest1",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": "0x633Ac5e2315b973417e8caa6B3Ad2162e0461ce1",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {
+    "isAllowed(holder)": true,
+    "isAllowed(unknown)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x688A4223b2eb26702827Fdf39a59aD373FE1e3b0",
+   "symbol": "AJ",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+   "holder_is_contract": false,
+   "holder_is_owner": true,
+   "rules": {
+    "isAllowed(holder)": true,
+    "isAllowed(unknown)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x9f632BE4E41739c562795ECe76ac4fB72c75F6cA",
+   "symbol": "amfiTest",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": "0x9f632BE4E41739c562795ECe76ac4fB72c75F6cA",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isAllowed(holder)": true,
+    "isAllowed(unknown)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xAb134c4662DD67D3b1BF90A9c0A6B91bB01DA31d",
+   "symbol": "ANTECIPE001 1",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0x33fF2049332a9520be5bb99C3a2f28703aE1db34",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x7B17B25EBD9a2588331754C6732fc4334060583E",
+   "symbol": "RCV",
+   "families": [
+    "roles",
+    "mint_burn"
+   ],
+   "holder": "0xAb134c4662DD67D3b1BF90A9c0A6B91bB01DA31d",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": false,
+    "reason": "Unauthorized()"
+   },
+   "one_from_holder": {
+    "ok": false,
+    "reason": "Unauthorized()"
+   }
+  },
+  {
+   "address": "0xe71177d0d17699aF42ee8Ef54701937f26F125c9",
+   "symbol": "RCV",
+   "families": [
+    "roles",
+    "mint_burn"
+   ],
+   "holder": "0x1e3260089E9335c161D0f58b311e1E0A164d49B8",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": false,
+    "reason": "Unauthorized()"
+   },
+   "one_from_holder": {
+    "ok": false,
+    "reason": "Unauthorized()"
+   }
+  },
+  {
+   "address": "0x6702Cf93c0571172d2cC17dF5aFC3D7Db2619f97",
+   "symbol": "ANTECIPE1",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x6702Cf93c0571172d2cC17dF5aFC3D7Db2619f97",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x113D4eD8424725310Ee259f68ba99C05396d117C",
+   "symbol": "ANTECIPE 3",
+   "families": [
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0x113D4eD8424725310Ee259f68ba99C05396d117C",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xA801A25d6813ED42225E26d69c088F85648a2e28",
+   "symbol": "CDBTST01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xA801A25d6813ED42225E26d69c088F85648a2e28",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xe179A4577d4d4411F4eD58D1C9fF063083080eb4",
+   "symbol": "BRL1",
+   "families": [
+    "mint_burn"
+   ],
+   "holder": "0x9070c1daBB11Dd5063dC5F1a8a58E0bBd5B0Eb01",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x5F9f67A65feB9190333a5148Ed54FAd55b406282",
+   "symbol": "BRLN",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn"
+   ],
+   "holder": "0x90C5d808960878f00616B02491E503d5161b500E",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": false,
+    "reason": "BRLN: insufficient balance"
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x94B4fa04CD52f1C4d77930FB739F66c8EA820067",
+   "symbol": "CDBTST01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x94B4fa04CD52f1C4d77930FB739F66c8EA820067",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xCD095edDaABA4D9Be801E4eF77fDBA47919782f3",
+   "symbol": "CDBTST01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xCD095edDaABA4D9Be801E4eF77fDBA47919782f3",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xbA98f9fcc47049eb70850BDD4A92146b2DE77513",
+   "symbol": "CDBTST01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xbA98f9fcc47049eb70850BDD4A92146b2DE77513",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xe5329F8ccFEfdaAcB8D007C77Dd07173aC0dB8D3",
+   "symbol": "1-DEB-PILAR-S01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xe5329F8ccFEfdaAcB8D007C77Dd07173aC0dB8D3",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x7F955117298C506601218C35A87750596E8c28EE",
+   "symbol": "1-DEB-PILAR-S02",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x7F955117298C506601218C35A87750596E8c28EE",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x863f28d752e5aB8EbCC58477f7c2BaA59508e810",
+   "symbol": "1-DEB-PILAR-S03",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x863f28d752e5aB8EbCC58477f7c2BaA59508e810",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x96c4fD126c6f21349a7cB393A14F7D6e62317cfe",
+   "symbol": "1-DEB-PILAR-S04",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x96c4fD126c6f21349a7cB393A14F7D6e62317cfe",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x1365105Ed513cA7980F5D2Da01DD2b4447A19ceC",
+   "symbol": "ECAT",
+   "families": [
+    "mint_burn"
+   ],
+   "holder": "0xa7f042f490b2F9F189e6F7644cd7Cf82EE2a9aA5",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xc36176673C3D827C9a41669861E36831d4cC9DBf",
+   "symbol": "ECAT",
+   "families": [
+    "mint_burn"
+   ],
+   "holder": "0xa7f042f490b2F9F189e6F7644cd7Cf82EE2a9aA5",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x84035676fa725c25346F91E17e4a9f1B41AB1F4F",
+   "symbol": "GIRU01",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles"
+   ],
+   "holder": "0xF9b455aFf1082bD657a92F6049ac930e9FD59CED",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "canTransfer(holder->unknown, 1)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+   "symbol": "NF01",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles",
+    "mint_burn"
+   ],
+   "holder": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "canTransfer(holder->unknown, 1)": false
+   },
+   "zero_from_unknown": {
+    "ok": false,
+    "reason": "CannotTransfer(address,address,uint256,uint256)"
+   },
+   "one_from_holder": {
+    "ok": false,
+    "reason": "CannotTransfer(address,address,uint256,uint256)"
+   }
+  },
+  {
+   "address": "0x424CdECec00bfe64be85F2d53A3e49Ee28d05F05",
+   "symbol": "NF02",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles",
+    "mint_burn"
+   ],
+   "holder": "0x9B170C46e8f8B9E7706abca1045828dE45619e10",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "canTransfer(holder->unknown, 1)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x6A05c0A11AAe5366F0A2520695b516ff6372f26c",
+   "symbol": "NF03",
+   "families": [
+    "pause",
+    "allowlist",
+    "forced_transfer",
+    "roles",
+    "mint_burn"
+   ],
+   "holder": "0x8b6878e92fC08c89fBd7E36388492De839FEedFd",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "canTransfer(holder->unknown, 1)": true
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x067f3c07a9f60C7Fc330E68B85c14A355fD965de",
+   "symbol": "nmRcv",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": "0x4d76D208692c1B1c22D77350b89396D76C947e22",
+   "holder_is_contract": false,
+   "holder_is_owner": true,
+   "rules": {
+    "isAllowed(holder)": true,
+    "isAllowed(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x6201d1D86321fE3E7023bBDa517492C0dbE87126",
+   "symbol": "oTEST-RAYLS-1",
+   "families": [
+    "owner"
+   ],
+   "holder": "0xb6A587c9B86B0c8C5C9F7250660ABFdF7019fe47",
+   "holder_is_contract": false,
+   "holder_is_owner": true,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xc6494f342f7129ED85FBdAf0E5b45EFeBd5953e8",
+   "symbol": "REIS",
+   "families": [
+    "owner"
+   ],
+   "holder": "0x05FeEF8bC222a91B22D135C6AD09e12d7E3D2CD6",
+   "holder_is_contract": false,
+   "holder_is_owner": true,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x04EEF8E4c8bf6778eF99F517be78f41928337443",
+   "symbol": "TEST",
+   "families": [
+    "freeze",
+    "roles",
+    "mint_burn"
+   ],
+   "holder": "0x62ca17e47cC2EFF4a81FC0E173cAfCb1B840635F",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x8e6effC1A950C2780BAC406243bbC1b58469C0Be",
+   "symbol": "TEST",
+   "families": [
+    "freeze",
+    "roles",
+    "mint_burn"
+   ],
+   "holder": "0x62ca17e47cC2EFF4a81FC0E173cAfCb1B840635F",
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xef793A04bcCff264457d01483Aed16aCBb526D65",
+   "symbol": "RALYS01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0xef793A04bcCff264457d01483Aed16aCBb526D65",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x5a4744a727334be34Cb1502859c352e0cEDF2582",
+   "symbol": "PUBLDRM01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x5a4744a727334be34Cb1502859c352e0cEDF2582",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0x7F769bcc3C59D1F5e0CB87a3AaA77fb5b6F43DE3",
+   "symbol": "PUBLDRM01",
+   "families": [
+    "pause",
+    "blocklist",
+    "allowlist",
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": "0x7F769bcc3C59D1F5e0CB87a3AaA77fb5b6F43DE3",
+   "holder_is_contract": true,
+   "holder_is_owner": false,
+   "rules": {
+    "isWhitelisted(holder)": false,
+    "isWhitelisted(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   }
+  },
+  {
+   "address": "0xF8174d735F74b7E51bE1DF6Ea2a5d3838F093Dc7",
+   "symbol": "nmRcv2",
+   "families": [
+    "pause",
+    "allowlist",
+    "owner"
+   ],
+   "holder": null,
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {
+    "isAllowed(unknown)": false
+   },
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": null
+  },
+  {
+   "address": "0xF1bd8Ee9660Badd433FF38EDfe33e2353feaB843",
+   "symbol": "SOMOSVALOR",
+   "families": [
+    "roles",
+    "mint_burn",
+    "upgrade"
+   ],
+   "holder": null,
+   "holder_is_contract": false,
+   "holder_is_owner": false,
+   "rules": {},
+   "zero_from_unknown": {
+    "ok": true,
+    "returned": "true",
+    "reason": null
+   },
+   "one_from_holder": null
+  }
+ ]
+}

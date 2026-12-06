@@ -1,0 +1,299 @@
+{
+ "block": 15920446,
+ "tokens": [
+  {
+   "symbol": "RLS",
+   "address": "0x07e17E17e17E17e17e17e17E17E17E17E17e17EA",
+   "from_abi": [
+    "mint_burn",
+    "pause",
+    "roles",
+    "upgrade"
+   ],
+   "from_bytecode": [
+    "mint_burn",
+    "pause",
+    "roles",
+    "upgrade"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "USDC.e",
+   "address": "0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001",
+   "from_abi": [
+    "blocklist",
+    "mint_burn",
+    "owner",
+    "pause",
+    "upgrade"
+   ],
+   "from_bytecode": [
+    "blocklist",
+    "mint_burn",
+    "owner",
+    "pause",
+    "upgrade"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "BRL1.p",
+   "address": "0xA069d3798FEAb32994aC5D98A9F011DA6024f334",
+   "from_abi": [
+    "mint_burn",
+    "pause",
+    "roles",
+    "upgrade"
+   ],
+   "from_bytecode": [
+    "mint_burn",
+    "pause",
+    "roles",
+    "upgrade"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "RLSTKONE02",
+   "address": "0x1811630B90e6966573e809270a5e9316A25DE6fe",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "AMC01",
+   "address": "0x2BDbD4001EAF67077105b388a5Cf2df26c65f1b7",
+   "from_abi": [
+    "allowlist",
+    "forced_transfer",
+    "pause",
+    "roles"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "forced_transfer",
+    "pause",
+    "roles"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "TKONE01",
+   "address": "0x8ffF24202C1360324571DF9cA8AFf5137A963492",
+   "from_abi": [
+    "allowlist",
+    "forced_transfer",
+    "pause",
+    "roles"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "forced_transfer",
+    "pause",
+    "roles"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "BRLT",
+   "address": "0xe14c117Ea3Eba1728cc8003590c04eb641F1e268",
+   "from_abi": [
+    "allowlist",
+    "blocklist",
+    "freeze",
+    "mint_burn",
+    "pause",
+    "roles",
+    "upgrade"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "blocklist",
+    "freeze",
+    "mint_burn",
+    "pause",
+    "roles",
+    "upgrade"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "amfiOne",
+   "address": "0xCc180Cb4031dE7C2Ec3d4c16e36EdE4c6550eda0",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "TKONE02",
+   "address": "0x870c2c4cfAf895f55163385813164E5808AE7029",
+   "from_abi": [
+    "allowlist",
+    "forced_transfer",
+    "pause",
+    "roles"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "forced_transfer",
+    "pause",
+    "roles"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "WETH",
+   "address": "0xd8cF92E9B6Fae6B32f795AcB11Edd50E8dD6Ff4d",
+   "from_abi": [
+    "mint_burn",
+    "owner"
+   ],
+   "from_bytecode": [
+    "mint_burn",
+    "owner"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "nmRcv",
+   "address": "0x7Ee9208dB3B34Cb0d4E21E510f02a72c2794b5a5",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "USD\u20ae0",
+   "address": "0x1343994e136B6b15CBB2eB4075e0E73b8c4Ebce0",
+   "from_abi": [
+    "blocklist",
+    "mint_burn",
+    "owner"
+   ],
+   "from_bytecode": [
+    "blocklist",
+    "mint_burn",
+    "owner"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "TKNONETest1",
+   "address": "0x6a466cc6841363873dDD048cB2dbE7b8D9bB7956",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "AJ",
+   "address": "0x688A4223b2eb26702827Fdf39a59aD373FE1e3b0",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "amfiTest",
+   "address": "0x9f632BE4E41739c562795ECe76ac4fB72c75F6cA",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "NF01",
+   "address": "0x36f480c489F4cF6AAcF91C7605504a840060e376",
+   "from_abi": [
+    "allowlist",
+    "forced_transfer",
+    "mint_burn",
+    "pause",
+    "roles"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "forced_transfer",
+    "mint_burn",
+    "pause",
+    "roles"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "nmRcv",
+   "address": "0x067f3c07a9f60C7Fc330E68B85c14A355fD965de",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  },
+  {
+   "symbol": "nmRcv2",
+   "address": "0xF8174d735F74b7E51bE1DF6Ea2a5d3838F093Dc7",
+   "from_abi": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "from_bytecode": [
+    "allowlist",
+    "owner",
+    "pause"
+   ],
+   "agree": true
+  }
+ ]
+}

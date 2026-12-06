@@ -1,0 +1,67 @@
+{
+ "chain_id": 1,
+ "block": 26572416,
+ "rpc": "https://ethereum-rpc.publicnode.com",
+ "rpc_calls": 15,
+ "utc": "2026-12-06T16:41:23Z",
+ "tokens": [
+  {
+   "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+   "symbol": "USDC",
+   "name": "known positive: Circle FiatToken (pause, blacklist, owner, mint/burn, upgradeable)",
+   "holders": 0,
+   "code_bytes": 23464,
+   "resolved": "OpenZeppelin legacy proxy -> 0x43506849d7c04f9138d1a2050bbf3a0c054402dd",
+   "families": [
+    "pause",
+    "blocklist",
+    "owner",
+    "mint_burn",
+    "upgrade"
+   ],
+   "selectors": {
+    "pause": [
+     "pause()",
+     "paused()",
+     "unpause()"
+    ],
+    "blocklist": [
+     "blacklist(address)",
+     "isBlacklisted(address)",
+     "unBlacklist(address)"
+    ],
+    "owner": [
+     "owner()",
+     "transferOwnership(address)"
+    ],
+    "mint_burn": [
+     "mint(address,uint256)"
+    ],
+    "upgrade": [
+     "upgradeTo(address)",
+     "upgradeToAndCall(address,bytes)"
+    ]
+   },
+   "live": {
+    "paused": false,
+    "owner": "0xfcb19e6a322b27c06842a71e8c725399f049ae3a",
+    "answers": [
+     "blocklist"
+    ]
+   }
+  },
+  {
+   "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+   "symbol": "WETH9",
+   "name": "known negative: WETH9 has no admin functions",
+   "holders": 0,
+   "code_bytes": 3124,
+   "resolved": "direct",
+   "families": [],
+   "selectors": {},
+   "live": {
+    "answers": []
+   }
+  }
+ ]
+}
